@@ -1,3 +1,9 @@
+echo
+echo
+echo Advent of Code 2026 - solved with Haskell
+echo -----------------------------------------
+
+echo
 echo Day1
 runghc day1.hs day1.input
 
