@@ -13,4 +13,4 @@ runghc day2.hs day2.input
 
 echo
 echo Day3
-runghc day3.hs day3.input
+ghc -O2 day3.hs -o bin/day3 && ./bin/day3 day3.input
