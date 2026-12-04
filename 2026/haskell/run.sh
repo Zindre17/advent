@@ -1,3 +1,5 @@
+mkdir -p bin
+
 echo
 echo
 echo Advent of Code 2026 - solved with Haskell
@@ -13,4 +15,8 @@ runghc day2.hs day2.input
 
 echo
 echo Day3
-ghc -O2 day3.hs -o bin/day3 && ./bin/day3 day3.input
+ghc -O2 day3.hs -o bin/day3 -outputdir obj/day3 && ./bin/day3 day3.input
+
+echo
+echo Day4
+ghc -O2 day4.hs -o bin/day4 -outputdir obj/day4 && ./bin/day4 day4.input
