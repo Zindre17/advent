@@ -44,3 +44,7 @@ ghc -O2 day9.hs -o bin/day9 -outputdir obj/day9 && ./bin/day9 day9.input
 echo
 echo Day10
 ghc -O2 day10.hs -o bin/day10 -outputdir obj/day10 && ./bin/day10 day10.input
+
+echo
+echo Day11
+ghc -O2 day11.hs -o bin/day11 -outputdir obj/day11 && ./bin/day11 day11.input
